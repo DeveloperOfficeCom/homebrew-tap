@@ -1,6 +1,6 @@
 cask "punchtual" do
-  version "0.5.13"
-  sha256 "4a8d4b9032c71a5cc6fd86bd8e8280e111adf4a55446fdb3dbd63ed60b514bc4"
+  version "0.5.16"
+  sha256 "87204752a62e3d971495aad24d5177331d43ff2f5f6edcbd4eb78a23e7f227ac"
 
   url "https://punchtual.app/downloads/Punchtual-#{version}.dmg"
   name "Punchtual"
